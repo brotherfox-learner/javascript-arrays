@@ -42,7 +42,18 @@ let orders = [
 ];
 
 // Start coding here
-let isArray;
-let creditCardTypeOfBlindermann;
-let productQuantityOfJoannet;
-let totalPurchaseOfDary;
+
+let isArray = Array.isArray(orders);
+console.log(isArray);
+let creditCardTypeOfBlindermann = orders[2].creditCardType;
+console.log(creditCardTypeOfBlindermann);
+orders[2].creditCardType = "visa";
+console.log(orders[2].creditCardType);
+let productQuantityOfJoannet = orders[3].productQuantity;
+console.log(orders[3].productQuantity)
+let totalPurchaseOfDary = orders[1].productPrice * orders[1].productQuantity;
+console.log(totalPurchaseOfDary)
+delete orders[0];
+console.log(orders)
+orders.splice(0,1);
+console.log(orders)
