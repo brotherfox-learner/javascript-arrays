@@ -12,3 +12,8 @@ const employees = [
 ];
 
 // Start coding here
+let person1 = {name: 'Alicia', age: 29, hobbies: ['Shopping', 'Reading novels']}
+let person2 = {name: 'Kody', age: 19, hobbies: ['Computer games', 'Wakeboard']}
+employees.push(person1,person2)
+
+console.log(employees)
